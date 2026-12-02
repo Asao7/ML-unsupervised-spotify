@@ -1,0 +1,7 @@
+Algoritmo,Clusters,Ruido (%),Silhouette (↑),Davies-Bouldin (↓),Calinski-Harabasz (↑)
+K-Means,7,0.0,0.1676,1.5169,764.4
+GMM,7,0.0,-0.0127,4.1754,254.6
+DBSCAN,2,2.8,0.5619,0.5236,163.9
+Agglomerative,2,0.0,0.1554,2.1106,836.7
+Agglomerative (K=7),7,0.0,0.1246,1.5994,629.0
+Mean Shift,8,0.0,0.338,1.3623,138.1
